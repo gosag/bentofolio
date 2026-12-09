@@ -41,16 +41,5 @@ export const projects: Project[] = [
     fullDescription:
       "A movie discovery app built on the TMDB API. Search by title, browse cast, ratings, and trailers, and get personalized recommendations powered by Gemini, which weighs your own ratings alongside IMDb scores.",
     stack: ["React", "JavaScript", "TMDB API", "Gemini API", "Vanilla CSS"],
-  },
-  {
-    title: "MERN-Backend-Core",
-    href: "https://github.com/gosag/mern-backend-core.git",
-    image: "/Backend-core.png",
-    imageAlt: "MERN-Backend-Core Preview",
-    shortDescription:
-      "A production-ready backend boilerplate with auth, error handling, and MongoDB integration.",
-    fullDescription:
-      "A production-ready backend boilerplate for MERN stack apps. Includes JWT authentication and authorization, centralized error handling, and MongoDB integration via Mongoose, built as a solid starting point for new projects.",
-    stack: ["Express", "Node.js", "MongoDB", "Mongoose", "JWT"],
-  },
+  }
 ];
