@@ -16,7 +16,7 @@ Hi, I'm **Gosa Girma** — a self-taught developer who turns complex ideas into 
 ## 🧩 Features
 
 - **Bento grid layout** — profile, skills, experience, projects, and achievements each in their own tidy card
-- **Contribution heatmap** — 1100+ contributions in the last year, visualized right on the homepage
+- **Contribution heatmap** — 1300+ contributions in the last year, visualized right on the homepage
 - **Live stats** — projects shipped, projects completed, years of experience
 - **Project showcase** with live links to featured builds
 - **Downloadable résumé** button
